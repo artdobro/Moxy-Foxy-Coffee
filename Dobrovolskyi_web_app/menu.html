@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню</title>
+    <link rel="icon" href="./images/moxy_foxy_coffee_logo.png?" type="image/png">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/menu.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img class="logo" src="./images/moxy_foxy_coffee_logo.png" alt="foxy moxy coffee logo">
+    <input type="checkbox" id="burger-toggle">
+
+    <label for="burger-toggle" class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <nav class="navigation">
+        <ul class="nav-list">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="orders.html">Замовлення</a></li>
+            <li><a href="profile.html">Профіль</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <h2 style="text-align: center;">Меню</h2>
+        <section class="menu-section">
+            <div class="menu-categories">
+                <button class="menu-filter">
+                    <img class="menu-category-icon" src="./images/icon-coffee-cup.png" alt="Гаряча кава">
+                    <span>Гаряча кава</span>
+                </button>
+                <button class="menu-filter">
+                    <img class="menu-category-icon" src="./images/iced-icon-coffee-cup.png" alt="Холодна кава">
+                    <span>Холодна кава</span>
+                </button>
+                <button class="menu-filter">
+                    <img class="menu-category-icon" src="./images/icon-tea-cup.png" alt="Чай">
+                    <span>Чай</span>
+                </button>
+                <button class="menu-filter">
+                    <img class="menu-category-icon" src="./images/icon-dessert.png" alt="Десерти">
+                    <span>Десерти</span>
+                </button>
+            </div>
+        </section>
+        <section>
+            <ul class="menu-list">
+                <li>
+                    <article class="menu-item">
+                        <img class="menu-item-image" src="./images/cappuccino.webp" alt="Капучино">
+                        <div class="menu-item-details">
+                            <h3 class="menu-item-name">Капучино</h3>
+                            <p class="menu-item-description">Класичний еспресо з ніжною молочною пінкою.</p>
+                            <span class="menu-item-price">70/80 грн</span>
+                            <button class="menu-item-button">Замовити</button>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="menu-item">
+                        <img class="menu-item-image" src="./images/Latte.jpg" alt="Айс-Лате">
+                        <div class="menu-item-details">
+                            <h3 class="menu-item-name">Лате</h3>
+                            <p class="menu-item-description">Еспресо з молочною пінкою.</p>
+                            <span class="menu-item-price">75/85 грн</span>
+                            <button class="menu-item-button">Замовити</button>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                    <article class="menu-item">
+                        <img class="menu-item-image" src="./images/tea.jpg" alt="Чай">
+                        <div class="menu-item-details">
+                            <h3 class="menu-item-name">Чай</h3>
+                            <p class="menu-item-description">Напій з чайних листків.</p>
+                            <span class="menu-item-price">25 грн</span>
+                            <button class="menu-item-button">Замовити</button>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Foxy Moxy Coffee. Всі права захищені.</p>
+    </footer>
+</body>
+</html>
