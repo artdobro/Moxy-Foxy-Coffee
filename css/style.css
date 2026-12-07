@@ -170,6 +170,15 @@ p{
     object-fit: cover;
 }
 
+.customer-review {
+    display: block;
+    padding: 15px;
+    max-width: 600px;
+    background-color: var(--card-bg);
+    border-left: 5px solid var(--button-bg);
+    font-style: italic;
+}
+
 footer {
     background-color: var(--header-bg);
     padding: 20px;
@@ -177,9 +186,81 @@ footer {
     color: var(--text-color);
 }
 
+/* Сторінка меню */
+.menu-section {
+    background-color: var(--text-color);
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+}
+.menu-categories {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+.menu-category-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.menu-filter{
+    width: 100%;
+    background-color: var(--block-pink);
+    padding: 5px 10px;
+    box-shadow:  0 5px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    border: none;;
+    border-radius: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.menu-list li {
+    display: flex;
+    min-width: 0;
+}
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+}
+.menu-item-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.menu-item-name {
+    min-height: 24px;
+    margin: 10px 0;
+    color: var(--heading-color);
+}
+.menu-item-description {
+    flex: 1;
+    margin: 0 0 10px;
+}
+.menu-item-price {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.menu-item-button {
+    width: 100%;
+    margin-top: auto;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--button-bg);
+    color: var(--text-light);
+    cursor: pointer;
+}
 
-/* Основная страница */
 
+/* Контактна сторінка */
 .contacts-page {
     padding: 25px 15px;
     background-color: var(--main-bg);
@@ -195,35 +276,23 @@ footer {
     color: var(--text-color);
     margin-bottom: 25px;
 }
-
-/* Контейнер секций */
-
 .contacts-container {
     display: flex;
     flex-direction: column;
     gap: 18px;
 }
-
-/* Карточки */
-
 .contacts-section {
     padding: 20px;
     background-color: var(--card-bg);
     border: 1px solid var(--block-pink);
     border-radius: 15px;
 }
-
-/* Заголовки карточек */
-
 .contacts-section h2 {
     margin-top: 0;
     margin-bottom: 18px;
     color: var(--heading-color);
     text-align: center;
 }
-
-/* Карта */
-
 .map-section iframe {
     display: block;
     width: 100%;
@@ -231,9 +300,6 @@ footer {
     border: none;
     border-radius: 10px;
 }
-
-/* Контактная информация */
-
 .contact-info {
     padding: 12px 0;
     border-bottom: 1px solid var(--header-bg);
@@ -257,4 +323,445 @@ footer {
 
 .contact-info a {
     text-decoration: none;
+}
+
+/* Сторінка профілю */
+.profile-page {
+    padding: 25px 15px;
+    background-color: var(--main-bg);
+}
+
+.profile-page h1 {
+    text-align: center;
+    color: var(--heading-color);
+}
+
+.profile-subtitle {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 25px;
+}
+.profile-section {
+    padding: 18px;
+    margin-bottom: 20px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--block-pink);
+    border-radius: 15px;
+}
+
+.profile-section h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    text-align: center;
+    color: var(--heading-color);
+}
+.profile-info {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--header-bg);
+}
+
+.profile-info p {
+    margin: 0 0 5px;
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+.profile-info span {
+    color: var(--heading-color);
+    font-weight: 600;
+}
+.profile-button {
+    padding: 10px 14px;
+    border: 1px solid var(--button-bg);
+    border-radius: 8px;
+    background-color: transparent;
+    color: var(--heading-color);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.profile-button:hover {
+    background-color: var(--header-bg);
+}
+
+.profile-section > .profile-button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.primary-button {
+    background-color: var(--button-bg);
+    color: var(--text-light);
+}
+
+.primary-button:hover {
+    background-color: var(--button-hover);
+}
+.bonus-info {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--header-bg);
+    border-radius: 12px;
+}
+
+.bonus-count {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+.bonus-info p {
+    margin: 5px 0 0;
+    color: var(--text-color);
+}
+
+.bonus-description {
+    margin-bottom: 0;
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.favorites-list,
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.favorite-order {
+    padding: 12px;
+    border: 1px solid var(--block-pink);
+    border-radius: 12px;
+    background-color: var(--main-bg);
+}
+
+.favorite-product {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--header-bg);
+}
+
+.favorite-product img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.favorite-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.favorite-product-info h3 {
+    margin: 0 0 5px;
+    color: var(--heading-color);
+}
+
+.favorite-product-info p {
+    margin: 3px 0;
+    font-size: 13px;
+    color: var(--text-color);
+}
+
+.favorite-product-info span {
+    display: block;
+    margin-top: 5px;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+.favorite-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    color: var(--text-color);
+}
+
+.favorite-total strong {
+    color: var(--heading-color);
+}
+.favorite-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.favorite-actions .profile-button {
+    flex: 1;
+    min-width: 0;
+}
+
+.delete-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    min-width: 42px;
+    border: 1px solid var(--block-pink);
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    cursor: pointer;
+}
+
+.delete-button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+.history-order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background-color: var(--main-bg);
+    border: 1px solid var(--block-pink);
+    border-radius: 10px;
+}
+
+.history-order h3 {
+    margin: 0 0 7px;
+    color: var(--heading-color);
+    font-size: 16px;
+}
+
+.history-order p {
+    margin: 0 0 7px;
+    font-size: 13px;
+    color: var(--text-color);
+}
+
+.history-order strong {
+    color: var(--heading-color);
+}
+
+.history-order button {
+    flex-shrink: 0;
+}
+
+/* Комп'ютери */
+@media (min-width: 1024px) {
+
+    header {
+        padding: 10px 60px;
+    }
+
+    .burger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        position: static;
+        width: auto;
+        background-color: transparent;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 35px;
+        padding: 0;
+    }
+
+    .nav-list a {
+        padding: 10px;
+        font-size: 16px;
+        transition: color 0.2s;
+    }
+
+    .logo {
+        width: 110px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+    }
+    .hero{
+        position: absolute;
+        top: 35%;
+        left: 30%;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .about-image {
+        width: 500px;
+        height: 400px;
+        object-fit: cover;
+    }
+    .about-section {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* Сторінка меню */
+    .menu-categories {
+        justify-content: center;
+        gap: 50px;
+        padding: 20px;
+    }
+
+    .menu-filter {
+        max-width: 180px;
+        padding: 8px;
+        text-align: center;
+        border-radius: 12px;
+    }
+    .menu-category-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* Контактна сторінка */
+    .contacts-page,
+    .profile-page {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 30px;
+    }
+
+    .contacts-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .map-section {
+        grid-row: span 2;
+    }
+
+    .map-section iframe {
+        height: 350px;
+    }
+
+    /* Сторінка профілю */
+    .profile-section {
+        padding: 25px;
+    }
+
+    .favorites-list,
+    .history-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .favorite-order {
+        padding: 20px;
+    }
+
+    footer {
+        padding: 30px;
+    }
+}
+
+/* Планшети */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .burger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        position: static;
+        width: auto;
+        background-color: transparent;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .nav-list a {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+    }
+    .hero{
+        position: absolute;
+        top: 20%;
+        left: 23%;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    /* Сторінка меню */
+    .menu-categories {
+        justify-content: center;
+        gap: 50px;
+        padding: 20px;
+    }
+
+    .menu-filter {
+        max-width: 180px;
+        padding: 8px;
+        text-align: center;
+        border-radius: 12px;
+    }
+    .menu-category-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* Контактна сторінка */
+    .contacts-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .map-section {
+        grid-column: span 2;
+    }
+
+    /* Сторінка профілю */
+    .profile-page,
+    .contacts-page {
+        padding: 30px;
+    }
+
+    .favorites-list,
+    .history-list {
+        gap: 20px;
+    }
+
+    .favorite-order {
+        padding: 18px;
+    }
 }
