@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини | Moxy Foxy Coffee</title>
+    <link rel="icon" href="../images/moxy_foxy_coffee_logo.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+    <script src="../js/news-data.js" defer></script>
+    <script src="../js/news.js" defer></script>
+    <script src="../js/script.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img class="logo" src="../images/moxy_foxy_coffee_logo.png" alt="foxy moxy coffee logo">
+    <button class="profile-button primary-button register-btn" id="register-btn" type="button">Реєстрація</button>
+
+    <button class="burger" id="burger-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="navigation" id="site-nav">
+        <ul class="nav-list">
+            <li><a href="../index.html">Головна</a></li>
+            <li><a href="./menu.html">Меню</a></li>
+            <li><a href="./contacts.html">Контакти</a></li>
+            <li><a href="./orders.html">Замовлення</a></li>
+            <li><a href="./news.html">Новини</a></li>
+            <li><a href="./profile.html">Профіль</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main class="news-page">
+        <h1>Новини</h1>
+        <p class="news-subtitle">Акції, новинки та події Moxy Foxy Coffee</p>
+
+        <div class="news-filters" role="group" aria-label="Фільтр новин">
+            <button type="button" class="news-filter active" data-category="all" aria-pressed="true">Усі</button>
+            <button type="button" class="news-filter" data-category="promo" aria-pressed="false">Акції</button>
+            <button type="button" class="news-filter" data-category="new" aria-pressed="false">Новинки</button>
+            <button type="button" class="news-filter" data-category="event" aria-pressed="false">Події</button>
+        </div>
+
+        <div id="news-list" class="news-list"></div>
+
+        <div class="news-footer">
+            <p id="news-counter" class="news-counter"></p>
+            <button type="button" id="news-more" class="profile-button primary-button news-more" hidden>Показати ще</button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Foxy Moxy Coffee. Всі права захищені.</p>
+    </footer>
+</body>
+</html>
