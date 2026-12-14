@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Замовлення</title>
-    <link rel="icon" href="./images/moxy_foxy_coffee_logo.png?" type="image/png">
-    <link rel="stylesheet" href="./css/style.css">
-    <script src="./js/script.js" defer></script>
+    <link rel="icon" href="../images/moxy_foxy_coffee_logo.png?" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
     </style>
@@ -16,14 +16,13 @@
         <img class="logo" src="../images/moxy_foxy_coffee_logo.png" alt="foxy moxy coffee logo">
         <button class="profile-button primary-button register-btn" id="register-btn" type="button">Реєстрація</button>
 
-    <input type="checkbox" id="burger-toggle">
-    <label for="burger-toggle" class="burger">
+    <button class="burger" id="burger-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav">
         <span></span>
         <span></span>
         <span></span>
-    </label>
+    </button>
 
-    <nav class="navigation">
+    <nav class="navigation" id="site-nav">
         <ul class="nav-list">
             <li><a href="../index.html">Головна</a></li>
             <li><a href="./menu.html">Меню</a></li>
